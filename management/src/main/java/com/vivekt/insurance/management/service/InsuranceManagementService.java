@@ -132,4 +132,12 @@ public class InsuranceManagementService {
 
 		return dashboard;
 	}
+	
+	public List<InsurancePlanDTO> getAllPlans() {
+		
+		List<InsurancePlanDTO> insurancePlansDto = planClient.getAllPlans();
+		return insurancePlansDto;
+		
+	}
+	
 }
