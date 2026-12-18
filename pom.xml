@@ -13,6 +13,8 @@ https://maven.apache.org/xsd/maven-4.0.0.xsd">
 <name>Insurance Company</name>
 <description>Insurance Company Microservices Monorepo</description>
 <modules>
+<module>auth-service</module>
+<module>security-common</module>
 <module>management</module>
 <module>employee</module>
 <module>enrollment</module>
