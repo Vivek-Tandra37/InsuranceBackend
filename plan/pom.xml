@@ -58,6 +58,11 @@
         <groupId>org.springframework.cloud</groupId>
         <artifactId>spring-cloud-starter-netflix-eureka-client</artifactId>
     </dependency>
+    <dependency>
+        <groupId>com.vivekt.insurance</groupId>
+        <artifactId>security-common</artifactId>
+        <version>${project.version}</version>
+    </dependency>
 
     <dependency>
         <groupId>org.springframework.boot</groupId>
